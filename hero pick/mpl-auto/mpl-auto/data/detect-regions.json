@@ -1,0 +1,205 @@
+{
+  "threshold": 0.7,
+  "slots": [
+    {
+      "id": "blue-ban-1",
+      "side": "blue",
+      "action": "ban",
+      "index": 0,
+      "x": 0.03,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "blue-ban-2",
+      "side": "blue",
+      "action": "ban",
+      "index": 1,
+      "x": 0.112,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "blue-ban-3",
+      "side": "blue",
+      "action": "ban",
+      "index": 2,
+      "x": 0.194,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "blue-ban-4",
+      "side": "blue",
+      "action": "ban",
+      "index": 3,
+      "x": 0.276,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "blue-ban-5",
+      "side": "blue",
+      "action": "ban",
+      "index": 4,
+      "x": 0.358,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "red-ban-1",
+      "side": "red",
+      "action": "ban",
+      "index": 0,
+      "x": 0.562,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "red-ban-2",
+      "side": "red",
+      "action": "ban",
+      "index": 1,
+      "x": 0.644,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "red-ban-3",
+      "side": "red",
+      "action": "ban",
+      "index": 2,
+      "x": 0.7260000000000001,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "red-ban-4",
+      "side": "red",
+      "action": "ban",
+      "index": 3,
+      "x": 0.808,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "red-ban-5",
+      "side": "red",
+      "action": "ban",
+      "index": 4,
+      "x": 0.8900000000000001,
+      "y": 0.09,
+      "w": 0.07,
+      "h": 0.075
+    },
+    {
+      "id": "blue-pick-1",
+      "side": "blue",
+      "action": "pick",
+      "index": 0,
+      "x": 0.035,
+      "y": 0.24,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "blue-pick-2",
+      "side": "blue",
+      "action": "pick",
+      "index": 1,
+      "x": 0.035,
+      "y": 0.385,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "blue-pick-3",
+      "side": "blue",
+      "action": "pick",
+      "index": 2,
+      "x": 0.035,
+      "y": 0.53,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "blue-pick-4",
+      "side": "blue",
+      "action": "pick",
+      "index": 3,
+      "x": 0.035,
+      "y": 0.6749999999999999,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "blue-pick-5",
+      "side": "blue",
+      "action": "pick",
+      "index": 4,
+      "x": 0.035,
+      "y": 0.82,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "red-pick-1",
+      "side": "red",
+      "action": "pick",
+      "index": 0,
+      "x": 0.89,
+      "y": 0.24,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "red-pick-2",
+      "side": "red",
+      "action": "pick",
+      "index": 1,
+      "x": 0.89,
+      "y": 0.385,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "red-pick-3",
+      "side": "red",
+      "action": "pick",
+      "index": 2,
+      "x": 0.89,
+      "y": 0.53,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "red-pick-4",
+      "side": "red",
+      "action": "pick",
+      "index": 3,
+      "x": 0.89,
+      "y": 0.6749999999999999,
+      "w": 0.075,
+      "h": 0.115
+    },
+    {
+      "id": "red-pick-5",
+      "side": "red",
+      "action": "pick",
+      "index": 4,
+      "x": 0.89,
+      "y": 0.82,
+      "w": 0.075,
+      "h": 0.115
+    }
+  ]
+}

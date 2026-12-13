@@ -1,0 +1,10 @@
+{
+  "name": "mpl-auto",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MLBB overlay data engine + fully editable overlay for OBS",
+  "scripts": {
+    "start": "node server/index.mjs"
+  }
+}

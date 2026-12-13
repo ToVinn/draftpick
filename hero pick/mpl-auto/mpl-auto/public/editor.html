@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MPL Auto Studio — Editor</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/shared/elements.css">
+  <link rel="stylesheet" href="/editor.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-left">
+      <button id="backBtn" class="text-btn" title="Buka preview overlay">‹ Preview</button>
+      <button id="undoBtn" class="icon-btn" title="Undo (Ctrl+Z)" disabled>↩ Undo</button>
+      <button id="redoBtn" class="icon-btn" title="Redo (Ctrl+Y)" disabled>↪ Redo</button>
+      <div class="divider-v"></div>
+      <div class="project-block">
+        <div class="project-name">MPL Auto Studio <span id="saveState" class="save-state">Saved</span></div>
+        <div class="project-sub"><span id="conn" class="conn"></span><span id="connText">Terputus</span></div>
+      </div>
+    </div>
+
+    <nav class="phase-switch" id="phaseBtns" title="Fase siaran">
+      <button data-phase="BRB">BRB</button>
+      <button data-phase="DRAFT">DRAFT</button>
+      <button data-phase="LIVE">LIVE</button>
+      <button data-phase="MVP">MVP</button>
+    </nav>
+
+    <div class="top-right">
+      <div class="zoom-group" title="Zoom canvas">
+        <button id="zoomOut">−</button>
+        <span id="zoomLabel">Fit</span>
+        <button id="zoomIn">+</button>
+        <button id="zoomFit">Fit</button>
+      </div>
+      <button id="saveBtn" class="primary" title="Ctrl+S">Save</button>
+    </div>
+  </header>
+
+  <div id="contextBar"><!-- dirender JS: toolbar ala Canva untuk elemen terpilih --></div>
+
+  <main>
+    <nav class="rail" id="rail">
+      <button class="rail-btn" data-tab="templates"><span class="rail-icon">▦</span>Templates</button>
+      <button class="rail-btn active" data-tab="elements"><span class="rail-icon">⬢</span>Elements</button>
+      <button class="rail-btn" data-tab="uploads"><span class="rail-icon">⬆</span>Uploads</button>
+      <button class="rail-btn" data-tab="images"><span class="rail-icon">🖼️</span>Images</button>
+      <button class="rail-btn" data-tab="draft"><span class="rail-icon">🎯</span>Draft</button>
+      <button class="rail-btn" data-tab="text"><span class="rail-icon">T</span>Text</button>
+      <button class="rail-btn" data-tab="shapes"><span class="rail-icon">⬜</span>Shapes</button>
+      <button class="rail-btn" data-tab="stickers"><span class="rail-icon">★</span>Stickers</button>
+      <button class="rail-btn" data-tab="cutout"><span class="rail-icon">✂️</span>Cutout</button>
+      <button class="rail-btn" data-tab="auto"><span class="rail-icon">🤖</span>Auto</button>
+      <div class="rail-spacer"></div>
+      <button class="rail-btn" data-tab="layers"><span class="rail-icon">☰</span>Layers</button>
+    </nav>
+
+    <aside id="left" class="panel">
+      <div id="sideContent"></div>
+      <details class="broadcast-box" open>
+        <summary>Broadcast Control</summary>
+        <div class="mini-form">
+          <label>Event Name <input id="mEvent"></label>
+          <div class="grid2">
+            <label>Round <input id="mRound"></label>
+            <label>BO <input id="mBo"></label>
+          </div>
+          <div class="grid2">
+            <label>Blue Tag <input id="mBlueTag"></label>
+            <label>Blue Name <input id="mBlueName"></label>
+          </div>
+          <div class="grid2">
+            <label>Red Tag <input id="mRedTag"></label>
+            <label>Red Name <input id="mRedName"></label>
+          </div>
+          <button id="applyMatch">Apply Match Info</button>
+          <div class="sub-title">Draft Feed (manual)</div>
+          <input id="heroInput" list="heroList" placeholder="Ketik nama hero…">
+          <datalist id="heroList"></datalist>
+          <div class="btn-row">
+            <button id="confirmHero" class="primary">✓ Confirm</button>
+            <button id="undoDraft">↶ Undo</button>
+            <button id="resetDraft">Reset</button>
+          </div>
+          <div class="sub-title">Match Timer</div>
+          <div class="btn-row">
+            <button id="tStart">▶ Start</button>
+            <button id="tPause">⏸ Pause</button>
+            <button id="tReset">↺ Reset</button>
+          </div>
+        </div>
+      </details>
+    </aside>
+
+    <section id="center">
+      <div id="canvasWrap">
+        <div id="editorStage"></div>
+      </div>
+    </section>
+
+    <aside id="right" class="panel">
+      <div id="inspector"></div>
+    </aside>
+  </main>
+
+  <footer class="statusbar">
+    <span><span id="conn2" class="conn"></span> <span id="connText2">Terputus</span></span>
+    <span class="sb-sep"></span>
+    <span>Fase: <b id="sbPhase">BRB</b></span>
+    <span class="sb-sep"></span>
+    <span id="sbSel">Tidak ada elemen terpilih — semua layer terlihat di editor (ghost = tidak tampil di fase ini)</span>
+    <span class="spacer"></span>
+    <span id="sbSaved">—</span>
+  </footer>
+
+  <input type="file" id="fileInput" accept="image/*,video/*" multiple hidden>
+
+  <dialog id="rawDialog">
+    <div class="dialog-head">
+      <strong>layout.json — edit mentah</strong>
+      <div>
+        <button id="rawApply" class="primary">Apply</button>
+        <button id="rawClose">Close</button>
+      </div>
+    </div>
+    <textarea id="rawText" spellcheck="false"></textarea>
+  </dialog>
+
+  <dialog id="calibDialog">
+    <div class="dialog-head">
+      <strong>Kalibrasi Kotak Slot Draft</strong>
+      <button id="calibClose">Tutup</button>
+    </div>
+    <div class="calib-wrap calib-big" id="calibWrapBig"></div>
+    <div class="tips" style="margin-top:10px">Geser kotak = pindah slot • tarik handle kanan-bawah = resize • merah = ban, biru = pick, emas = slot terpilih. Perubahan langsung tersimpan ke server &amp; dipakai script auto-detect. Kotak harus pas menutupi icon hero di layar draft asli.</div>
+  </dialog>
+
+  <div id="toast"></div>
+  <script type="module" src="/editor.js"></script>
+</body>
+</html>

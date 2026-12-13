@@ -1,0 +1,200 @@
+{
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "name": "Background",
+      "type": "box",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "style": {
+        "background": "linear-gradient(135deg, #0a0e17 0%, #111827 55%, #0a0e17 100%)"
+      },
+      "visibility": [],
+      "z": 0
+    },
+    {
+      "id": "top-strip",
+      "name": "Top Strip",
+      "type": "box",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 64
+      },
+      "style": {
+        "background": "rgba(8, 12, 20, 0.88)",
+        "border": "0 0 2px 0 solid #f5c518"
+      },
+      "visibility": [
+        "DRAFT",
+        "LIVE",
+        "MVP"
+      ],
+      "z": 1
+    },
+    {
+      "id": "event-name",
+      "name": "Event Name",
+      "type": "text",
+      "rect": {
+        "x": 40,
+        "y": 10,
+        "w": 900,
+        "h": 44
+      },
+      "bind": "event.name",
+      "style": {
+        "fontSize": 30,
+        "fontWeight": 700,
+        "fontFamily": "Rajdhani, sans-serif",
+        "color": "#ffffff",
+        "letterSpacing": 2,
+        "align": "left"
+      },
+      "visibility": [
+        "DRAFT",
+        "LIVE",
+        "MVP"
+      ],
+      "z": 2
+    },
+    {
+      "id": "event-meta",
+      "name": "Event Meta",
+      "type": "text",
+      "rect": {
+        "x": 1020,
+        "y": 12,
+        "w": 860,
+        "h": 40
+      },
+      "template": "{event.round} • {event.bo} • MATCH {event.matchNum}",
+      "style": {
+        "fontSize": 24,
+        "fontWeight": 600,
+        "fontFamily": "Rajdhani, sans-serif",
+        "color": "#f5c518",
+        "letterSpacing": 1,
+        "align": "right"
+      },
+      "visibility": [
+        "DRAFT",
+        "LIVE",
+        "MVP"
+      ],
+      "z": 2
+    },
+    {
+      "id": "team-left",
+      "name": "Team Panel Left",
+      "type": "teamPanel",
+      "bind": "teams.blue",
+      "rect": {
+        "x": 40,
+        "y": 92,
+        "w": 420,
+        "h": 100
+      },
+      "style": {},
+      "visibility": [
+        "DRAFT",
+        "LIVE"
+      ],
+      "z": 3
+    },
+    {
+      "id": "team-right",
+      "name": "Team Panel Right",
+      "type": "teamPanel",
+      "bind": "teams.red",
+      "rect": {
+        "x": 1460,
+        "y": 92,
+        "w": 420,
+        "h": 100
+      },
+      "style": {},
+      "visibility": [
+        "DRAFT",
+        "LIVE"
+      ],
+      "z": 3
+    },
+    {
+      "id": "draft-board",
+      "name": "Draft Board",
+      "type": "draftBoard",
+      "rect": {
+        "x": 20,
+        "y": 640,
+        "w": 1878,
+        "h": 419
+      },
+      "style": {
+        "cardFit": "frame",
+        "cardScale": 1,
+        "cardW": 132,
+        "cardH": 185,
+        "cardGap": 8,
+        "nameSize": 16,
+        "showPortrait": true,
+        "showRole": true,
+        "showCenterInfo": false,
+        "headerKicker": "",
+        "headerTitleOverride": "ANJGGGGGGGGGGGGGGGGGGGG"
+      },
+      "visibility": [
+        "DRAFT"
+      ],
+      "z": 4
+    },
+    {
+      "id": "sponsor-strip",
+      "name": "Sponsor Strip",
+      "type": "sponsorStrip",
+      "rect": {
+        "x": 0,
+        "y": 1000,
+        "w": 1920,
+        "h": 80
+      },
+      "style": {},
+      "visibility": [
+        "LIVE"
+      ],
+      "z": 4
+    },
+    {
+      "id": "main-frame",
+      "name": "Main Frame",
+      "type": "frame",
+      "text": "MPL AUTO CUP",
+      "rect": {
+        "x": 14,
+        "y": 80,
+        "w": 1892,
+        "h": 986
+      },
+      "style": {
+        "frameStyle": "corners",
+        "borderWidth": 5,
+        "borderColor": "#f5c518",
+        "borderStyle": "solid",
+        "cornerLength": 72,
+        "radius": 18,
+        "labelSize": 16
+      },
+      "visibility": [],
+      "z": 20
+    }
+  ]
+}

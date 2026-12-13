@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "phase": "DRAFT",
+  "event": {
+    "name": "MPL AUTO CUP",
+    "round": "GROUP STAGE",
+    "bo": "BO3",
+    "matchNum": 1,
+    "game": 1
+  },
+  "teams": {
+    "blue": {
+      "tag": "ECA",
+      "name": "Team ECA",
+      "logo": ""
+    },
+    "red": {
+      "tag": "RT4A",
+      "name": "Team RT4A",
+      "logo": ""
+    }
+  },
+  "draft": {
+    "step": 7,
+    "blue": {
+      "bans": [
+        "Miya",
+        "Alice",
+        "Tigreal"
+      ],
+      "picks": [
+        "Karina"
+      ]
+    },
+    "red": {
+      "bans": [
+        "Balmond",
+        "Saber",
+        "Akai"
+      ],
+      "picks": []
+    },
+    "history": [
+      {
+        "side": "blue",
+        "action": "ban",
+        "hero": "Miya"
+      },
+      {
+        "side": "red",
+        "action": "ban",
+        "hero": "Balmond"
+      },
+      {
+        "side": "blue",
+        "action": "ban",
+        "hero": "Alice"
+      },
+      {
+        "side": "red",
+        "action": "ban",
+        "hero": "Saber"
+      },
+      {
+        "side": "blue",
+        "action": "ban",
+        "hero": "Tigreal"
+      },
+      {
+        "side": "red",
+        "action": "ban",
+        "hero": "Akai"
+      },
+      {
+        "side": "blue",
+        "action": "pick",
+        "hero": "Karina"
+      }
+    ],
+    "turn": {
+      "complete": false,
+      "side": "red",
+      "action": "pick",
+      "phase": "PICK PHASE 1",
+      "step": 8,
+      "total": 20
+    }
+  },
+  "match": {
+    "kills": {
+      "blue": 0,
+      "red": 0
+    },
+    "gold": {
+      "blue": 0,
+      "red": 0
+    },
+    "timer": "00:00"
+  },
+  "brb": {
+    "text": "BE RIGHT BACK"
+  },
+  "mvp": {
+    "player": "",
+    "hero": "",
+    "kills": 0,
+    "deaths": 0,
+    "assists": 0,
+    "team": "blue"
+  },
+  "sponsors": []
+}

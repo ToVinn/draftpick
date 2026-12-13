@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MPL Auto — Hero Picker Dock</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/draft-dock.css">
+</head>
+<body>
+  <main id="picker" aria-label="Hero selection dock">
+    <header class="picker-head">
+      <div class="brand-row"><span class="brand-mark">ML</span><div><h1>HERO PICKER</h1><p>LIVE DRAFT CONTROL</p></div><span class="connection" id="connection">CONNECTING</span></div>
+      <div class="turn-banner" id="turnBanner">Memuat giliran draft…</div>
+      <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Cari hero…" autocomplete="off"><kbd>/</kbd></label>
+      <div class="toolbar"><span id="draftCount">BAN 0/10 · PICK 0/10</span><div><button id="undoBtn" type="button">↶ Undo</button><button id="resetBtn" type="button" class="reset">Reset</button></div></div>
+    </header>
+    <section class="hero-list-wrap" aria-label="Daftar hero"><div id="heroGrid" class="hero-grid"></div><div id="empty" class="empty" hidden>Hero tidak ditemukan.</div></section>
+    <div id="resetConfirm" class="reset-confirm" hidden role="dialog" aria-modal="true" aria-label="Konfirmasi reset draft">
+      <div class="confirm-card"><b>Reset semua pick dan ban?</b><span>Semua pilihan draft akan dikosongkan.</span><div><button id="cancelReset" type="button">Batal</button><button id="confirmReset" type="button" class="danger-button">Reset draft</button></div></div>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script type="module" src="/draft-dock.js"></script>
+</body>
+</html>
